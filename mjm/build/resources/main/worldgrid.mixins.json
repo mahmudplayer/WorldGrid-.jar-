@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "dev.worldgrid.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "SelectWorldScreenMixin",
+    "PauseScreenMixin",
+    "MinecraftMixin",
+    "GameRendererAccessor",
+    "PureCaptureMixin",
+    "PureCaptureMixin",
+    "PureCaptureMixin",
+    "PureCaptureMixin",
+    "PureCaptureMixin",
+    "TitleScreenMixin",
+    "VideoSettingsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "GameRendererMixin",
+    "PureCaptureMixin"
+  ]
+}
